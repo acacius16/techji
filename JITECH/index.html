@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Jitech Solutions | Software and IT systems built around your business</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="loading">
+    <div id="loader" role="status" aria-live="polite">
+        <div class="ld">
+            <div class="ld-stack" aria-hidden="true"><i></i><i></i><i></i></div>
+            <b>Jitech Solutions</b>
+            <p>Loading your experience</p>
+            <div class="ld-bar"><span id="ldbar"></span></div>
+        </div>
+    </div>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="i-finger" viewBox="0 0 48 48">
+            <path
+                d="M14 20a10 10 0 0 1 20 0v6M10 28v-8a14 14 0 0 1 28 0v4M18 40c2-4 2-8 2-12a4 4 0 0 1 8 0c0 6-1 10-3 14M24 34c0 3-.5 5-1.5 8M34 32c0 4-.5 7-2 10" />
+        </symbol>
+        <symbol id="i-pos" viewBox="0 0 48 48">
+            <rect x="8" y="6" width="32" height="22" rx="3" />
+            <path d="M16 36h16M24 28v8M12 42h24M14 14h12M14 20h8" />
+        </symbol>
+        <symbol id="i-park" viewBox="0 0 48 48">
+            <path d="M6 30h36M10 30v10M38 30v10M12 22l24-8" />
+            <circle cx="38" cy="13" r="3" />
+            <path d="M12 22v8" />
+        </symbol>
+        <symbol id="i-box" viewBox="0 0 48 48">
+            <path d="M24 6l16 8v20l-16 8-16-8V14zM8 14l16 8 16-8M24 22v20" />
+        </symbol>
+        <symbol id="i-code" viewBox="0 0 48 48">
+            <path d="M18 14L8 24l10 10M30 14l10 10-10 10M27 10l-6 28" />
+        </symbol>
+        <symbol id="i-print" viewBox="0 0 48 48">
+            <path d="M14 18V8h20v10M14 34H8V18h32v16h-6M14 28h20v14H14z" />
+        </symbol>
+    </svg>
+
+    <header>
+        <div class="wrap nav">
+            <a class="logo" href="#top" aria-label="Jitech Solutions home"><i>J</i>Jitech</a>
+            <nav aria-label="Main">
+                <ul>
+                    <li><a class="l" href="#solutions">Solutions</a></li>
+                    <li><a class="l" href="#work">Work</a></li>
+                    <li><a class="l" href="#process">Process</a></li>
+                    <li><a class="l" href="#warranty">Warranty</a></li>
+                    <li><a class="l" href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="actions">
+                <button class="theme" id="theme" aria-label="Switch light or dark mode">☾</button>
+                <a class="btn p" href="#">Sign in</a>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+        <section class="hero" style="padding-top:64px">
+            <div class="wrap">
+                <div>
+                    <p class="status"><b></b>Technology partner in the Philippines since 2018</p>
+                    <h1>One system for every <em>door, till and gate</em> in your business.</h1>
+                    <p class="lead">Jitech designs, installs and supports custom software, biometrics, POS, parking and
+                        warehouse systems, then keeps them running.</p>
+                    <div class="cta">
+                        <a class="btn p" href="#contact">Get a free consultation</a>
+                        <a class="btn g" href="#work">See our work</a>
+                    </div>
+                </div>
+
+                <div class="stage" id="stage">
+                    <div class="iso" id="iso" role="tablist" aria-label="Jitech solution layers">
+                        <div class="slab" role="tab" tabindex="0" data-i="0">
+                            <div class="slab-row">
+                                <div class="slab-thumb ph" data-name="images/attendance-card.jpg">
+                                    <img src="images/attendance-card.jpg" alt="Time and attendance biometric terminal"
+                                        loading="lazy" onerror="this.remove()">
+                                </div>
+                                <svg>
+                                    <use href="#i-finger" />
+                                </svg>
+                            </div>
+                            <span>Time and attendance</span>
+                            <small>Face and fingerprint</small>
+                        </div>
+
+                        <div class="slab" role="tab" tabindex="0" data-i="1">
+                            <div class="slab-row">
+                                <div class="slab-thumb ph" data-name="images/pos-card.jpg">
+                                    <img src="images/pos-card.jpg" alt="Point of sale terminal setup" loading="lazy"
+                                        onerror="this.remove()">
+                                </div>
+                                <svg>
+                                    <use href="#i-pos" />
+                                </svg>
+                            </div>
+                            <span>POS</span>
+                            <small>Sales and reports</small>
+                        </div>
+
+                        <div class="slab" role="tab" tabindex="0" data-i="2">
+                            <div class="slab-row">
+                                <div class="slab-thumb ph" data-name="images/parking-card.jpg">
+                                    <img src="images/parking-card.jpg" alt="Parking barrier gate and ticketing"
+                                        loading="lazy" onerror="this.remove()">
+                                </div>
+                                <svg>
+                                    <use href="#i-park" />
+                                </svg>
+                            </div>
+                            <span>Parking</span>
+                            <small>Ticket and gate</small>
+                        </div>
+
+                        <div class="slab" role="tab" tabindex="0" data-i="3">
+                            <div class="slab-row">
+                                <div class="slab-thumb ph" data-name="images/warehouse-card.jpg">
+                                    <img src="images/warehouse-card.jpg" alt="Warehouse and inventory tracking"
+                                        loading="lazy" onerror="this.remove()">
+                                </div>
+                                <svg>
+                                    <use href="#i-box" />
+                                </svg>
+                            </div>
+                            <span>Warehouse</span>
+                            <small>Barcode and stock</small>
+                        </div>
+                    </div>
+
+                    <div class="readout">
+                        <div>
+                            <h3 id="rt"></h3>
+                            <p id="rp" aria-live="polite"></p>
+                        </div>
+                        <div class="picker" id="picker"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="facts">
+            <div class="wrap">
+                <div class="fact"><b data-n="10000">10K+</b><span>Devices deployed</span></div>
+                <div class="fact"><b data-n="500">500+</b><span>Business partners</span></div>
+                <div class="fact"><b data-n="8">8+</b><span>Years of experience</span></div>
+                <div class="fact"><b>24/7</b><span>Expert support</span></div>
+            </div>
+        </div>
+
+        <section id="solutions">
+            <div class="wrap">
+                <div class="head">
+                    <h2>What we offer</h2>
+                    <p>Hardware, software and print, supplied and supported by one team.</p>
+                </div>
+                <div class="grid" id="grid">
+                    <a class="card" href="attendance.html">
+                        <div class="ph thumb" data-name="images/attendance-card.jpg"><img
+                                src="images/attendance-card.jpg" alt="Time and attendance" loading="lazy"
+                                onerror="this.remove()"></div>
+                        <div class="ic"><svg>
+                                <use href="#i-finger" />
+                            </svg></div>
+                        <h3>Time and attendance</h3>
+                        <p>Biometric time tracking that feeds your payroll.</p>
+                        <ul class="tags">
+                            <li>Biometric</li>
+                            <li>Payroll ready</li>
+                        </ul><span class="more">View details</span>
+                    </a>
+                    <a class="card" href="pos.html">
+                        <div class="ph thumb" data-name="images/pos-card.jpg"><img src="images/pos-card.jpg"
+                                alt="POS systems" loading="lazy" onerror="this.remove()"></div>
+                        <div class="ic"><svg>
+                                <use href="#i-pos" />
+                            </svg></div>
+                        <h3>POS systems</h3>
+                        <p>Sales, receipts and reports in one setup.</p>
+                        <ul class="tags">
+                            <li>Hardware</li>
+                            <li>Software</li>
+                            <li>Integration</li>
+                        </ul><span class="more">View details</span>
+                    </a>
+                    <a class="card" href="parking.html">
+                        <div class="ph thumb" data-name="images/parking-card.jpg"><img src="images/parking-card.jpg"
+                                alt="Parking systems" loading="lazy" onerror="this.remove()"></div>
+                        <div class="ic"><svg>
+                                <use href="#i-park" />
+                            </svg></div>
+                        <h3>Parking systems</h3>
+                        <p>Ticketing, barrier gates and payment at entry and exit.</p>
+                        <ul class="tags">
+                            <li>Ticketing</li>
+                            <li>Barrier gates</li>
+                            <li>Payment</li>
+                        </ul><span class="more">View details</span>
+                    </a>
+                    <a class="card" href="warehouse.html">
+                        <div class="ph thumb" data-name="images/warehouse-card.jpg"><img src="images/warehouse-card.jpg"
+                                alt="Warehouse and inventory" loading="lazy" onerror="this.remove()"></div>
+                        <div class="ic"><svg>
+                                <use href="#i-box" />
+                            </svg></div>
+                        <h3>Warehouse and inventory</h3>
+                        <p>Know what you have and where it is, with barcode scanning.</p>
+                        <ul class="tags">
+                            <li>Barcode</li>
+                            <li>Tracking</li>
+                            <li>Reports</li>
+                        </ul><span class="more">View details</span>
+                    </a>
+                    <a class="card" href="software.html">
+                        <div class="ph thumb" data-name="images/software-card.jpg"><img src="images/software-card.jpg"
+                                alt="Software development services" loading="lazy" onerror="this.remove()"></div>
+                        <div class="ic"><svg>
+                                <use href="#i-code" />
+                            </svg></div>
+                        <h3>Software development</h3>
+                        <p>Web, mobile and business systems built to your process.</p>
+                        <ul class="tags">
+                            <li>Web apps</li>
+                            <li>Mobile apps</li>
+                            <li>Integration</li>
+                        </ul><span class="more">View details</span>
+                    </a>
+                    <a class="card" href="print.html">
+                        <div class="ph thumb" data-name="images/print-card.jpg"><img src="images/print-card.jpg"
+                                alt="Jitech Print" loading="lazy" onerror="this.remove()"></div>
+                        <div class="ic"><svg>
+                                <use href="#i-print" />
+                            </svg></div>
+                        <h3>Jitech Print</h3>
+                        <p>Tarpaulins, stickers and shirts for business and events.</p>
+                        <ul class="tags">
+                            <li>Tarpaulin</li>
+                            <li>Stickers</li>
+                            <li>Shirts</li>
+                        </ul><span class="more">View details</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="work" class="work">
+            <div class="wrap">
+                <div class="head">
+                    <h2>Recent project types</h2>
+                    <p>Real installations and deployments by our team.</p>
+                </div>
+                <div class="cases">
+                    <article class="case has-img" style="--img:url('images/parking-project.jpg')"><small>Parking
+                            systems</small>
+                        <h3>Parking automation</h3>
+                        <p>Structured entry, payment and exit for managed parking facilities.</p>
+                    </article>
+                    <article class="case has-img" style="--img:url('images/pos-project.jpg')"><small>Point of
+                            sale</small>
+                        <h3>POS deployments</h3>
+                        <p>Cashier terminals, drawers and printers installed and trained.</p>
+                    </article>
+                    <article class="case has-img" style="--img:url('images/attendance-project.jpg')">
+                        <small>Attendance</small>
+                        <h3>Biometric rollouts</h3>
+                        <p>Face and fingerprint devices connected to payroll.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="process">
+            <div class="wrap">
+                <div class="head">
+                    <h2>How a project runs</h2>
+                </div>
+                <div class="steps">
+                    <div class="step">
+                        <h3>Consult</h3>
+                        <p>We learn how your team works and what you need to track.</p>
+                    </div>
+                    <div class="step">
+                        <h3>Design</h3>
+                        <p>You get a clear scope, devices and price before we start.</p>
+                    </div>
+                    <div class="step">
+                        <h3>Install</h3>
+                        <p>We set up hardware and software, then train your staff.</p>
+                    </div>
+                    <div class="step">
+                        <h3>Support</h3>
+                        <p>We fix issues fast and keep your systems updated.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="warranty" style="padding-top:0">
+            <div class="wrap duo">
+                <div class="panel dark">
+                    <h2>Warranty and support</h2>
+                    <p>Our devices come with warranty, and our team stays on call after installation.</p>
+                    <ul>
+                        <li>1 year warranty on listed devices</li>
+                        <li>Remote and on-site support</li>
+                        <li>Updates and training included</li>
+                    </ul>
+                </div>
+                <div class="panel" id="contact">
+                    <h2>Talk to us</h2>
+                    <p style="color:var(--muted)">Tell us what you need. We reply with options and pricing.</p>
+                    <form id="form">
+                        <input name="n" placeholder="Your name" required aria-label="Your name">
+                        <select name="s" aria-label="Solution">
+                            <option>Time and attendance</option>
+                            <option>POS systems</option>
+                            <option>Parking systems</option>
+                            <option>Warehouse and inventory</option>
+                            <option>Software development</option>
+                            <option>Jitech Print</option>
+                        </select>
+                        <textarea name="m" placeholder="What do you want to set up?" aria-label="Message"></textarea>
+                        <button class="btn p" type="submit">Send inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap"><span>© Jitech Solutions</span><span>Software, IT systems, biometrics, POS and parking
+                technology.</span></div>
+    </footer>
+
+    <noscript>
+        <style>
+            #loader {
+                display: none
+            }
+
+            body.loading {
+                overflow: auto
+            }
+        </style>
+    </noscript>
+    <script src="script.js" defer></script>
+</body>
+
+</html>
